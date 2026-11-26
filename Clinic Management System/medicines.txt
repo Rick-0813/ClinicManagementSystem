@@ -6,4 +6,4 @@ M005|Amoxicillin Antibiotic|15|30
 M006|Cetirizine (Allergy)|1.5|80
 M007|Gastric Pill|2.2|15
 M008|Eye Drops (Dry Eyes)|18.9|60
-M009| Gastric Pill|8|45
+M010|vitamin a|15|100
